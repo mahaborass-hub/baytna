@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0f4c5c">
+<meta name="apple-mobile-web-app-title" content="بيتنا">
+<title>بيتنا</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" sizes="180x180" href="https://mahaborass-hub.github.io/baytna/logo.png">
+<link rel="icon" type="image/png" href="https://mahaborass-hub.github.io/baytna/logo.png">
+<link rel="manifest" href="https://mahaborass-hub.github.io/baytna/app.webmanifest">
+<link href="https://fonts.googleapis.com/css2?family=Changa:wght@400;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;min-height:100vh;min-height:100dvh;background:#0f4c5c;color:#fbf3e6;font:400 18px/1.6 Changa,-apple-system,sans-serif;display:grid;place-items:center;padding:24px;box-sizing:border-box}
+main{width:100%;max-width:340px}
+img{width:150px;display:block;margin:0 auto 8px}
+h1{font-size:23px;font-weight:600;text-align:center;margin:0 0 10px}
+ol{margin:0 0 24px;padding-inline-start:24px}li{margin:8px 0}
+a{display:block;text-align:center;background:#f29e4c;color:#10272e;font-weight:600;border-radius:14px;padding:13px;text-decoration:none}
+</style>
+</head>
+<body>
+<main>
+<img src="logo.png" alt="بيتنا" width="150" height="150">
+<h1>أضف بيتنا إلى شاشتك الرئيسية</h1>
+<ol><li>اضغط زر المشاركة في Safari.</li><li>اختر «إضافة إلى الشاشة الرئيسية».</li><li>اضغط «إضافة»، ثم افتح بيتنا من الأيقونة.</li></ol>
+<a id="go" href="https://script.google.com/macros/s/AKfycbwBke9o26T50L-P7pal5Py1g6Jtl8siRLzSJn36REuHhjFJVmh0nhL1n0dNIsSYbgUr/exec">فتح التطبيق الآن</a>
+</main>
+<script>
+// لا تحويل داخل Safari، حتى يقرأ iPhone اللوغو. التحويل يحدث فقط عند الفتح من أيقونة الشاشة الرئيسية
+if(navigator.standalone||matchMedia('(display-mode: standalone)').matches){
+  document.querySelector('h1').textContent='جارٍ فتح بيتنا…';document.querySelector('ol').hidden=true;
+  setTimeout(function(){location.href=document.getElementById('go').href},300);
+}
+</script>
+</body>
+</html>
